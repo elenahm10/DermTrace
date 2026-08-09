@@ -1,0 +1,829 @@
+lesion_id,image_id,dx,dx_type,age,sex,localization,path,clinical_idx,label,has_duplicates
+HAM_0004353,ISIC_0029262,nv,follow_up,55.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029262.jpg,5296,5,no
+HAM_0000003,ISIC_0027886,nv,follow_up,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027886.jpg,3374,5,no
+HAM_0005329,ISIC_0028686,nv,histo,45.0,female,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028686.jpg,9190,5,no
+HAM_0003252,ISIC_0029977,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029977.jpg,5742,5,no
+HAM_0001038,ISIC_0024706,vasc,consensus,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024706.jpg,2453,6,no
+HAM_0007401,ISIC_0031849,nv,follow_up,45.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031849.jpg,5682,5,no
+HAM_0005366,ISIC_0026211,nv,follow_up,50.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026211.jpg,3005,5,no
+HAM_0005718,ISIC_0029549,akiec,histo,70.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029549.jpg,9915,0,no
+HAM_0003031,ISIC_0030445,mel,histo,75.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030445.jpg,1295,4,no
+HAM_0002494,ISIC_0033686,nv,histo,65.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033686.jpg,7125,5,no
+HAM_0007492,ISIC_0032193,nv,follow_up,35.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032193.jpg,3500,5,no
+HAM_0007263,ISIC_0028130,nv,histo,50.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028130.jpg,8763,5,no
+HAM_0002065,ISIC_0028776,nv,follow_up,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028776.jpg,5958,5,no
+HAM_0007209,ISIC_0028365,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028365.jpg,3474,5,no
+HAM_0004771,ISIC_0024622,nv,follow_up,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024622.jpg,5147,5,no
+HAM_0000968,ISIC_0026074,bcc,histo,40.0,female,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026074.jpg,2754,1,no
+HAM_0000146,ISIC_0027667,nv,histo,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027667.jpg,8389,5,no
+HAM_0000979,ISIC_0028043,bkl,histo,70.0,male,scalp,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028043.jpg,556,2,no
+HAM_0005909,ISIC_0026045,mel,histo,65.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026045.jpg,2253,4,no
+HAM_0007458,ISIC_0030266,nv,follow_up,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030266.jpg,5991,5,no
+HAM_0005093,ISIC_0030517,nv,follow_up,55.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030517.jpg,3044,5,no
+HAM_0006612,ISIC_0031426,nv,follow_up,40.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031426.jpg,6596,5,no
+HAM_0005067,ISIC_0026261,nv,follow_up,50.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026261.jpg,4235,5,no
+HAM_0001804,ISIC_0029604,nv,follow_up,45.0,female,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029604.jpg,3440,5,no
+HAM_0002932,ISIC_0027841,nv,follow_up,60.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027841.jpg,5437,5,no
+HAM_0005874,ISIC_0027326,bkl,consensus,75.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027326.jpg,1093,2,no
+HAM_0006232,ISIC_0033043,nv,consensus,60.0,male,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033043.jpg,9554,5,no
+HAM_0002406,ISIC_0030568,nv,follow_up,50.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030568.jpg,5715,5,no
+HAM_0004369,ISIC_0025969,nv,histo,40.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025969.jpg,8409,5,no
+HAM_0002088,ISIC_0024377,nv,histo,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024377.jpg,9146,5,no
+HAM_0000962,ISIC_0028674,nv,follow_up,60.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028674.jpg,4385,5,no
+HAM_0004845,ISIC_0026486,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026486.jpg,4722,5,no
+HAM_0000730,ISIC_0026619,nv,follow_up,50.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026619.jpg,6546,5,no
+HAM_0003117,ISIC_0027917,nv,histo,35.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027917.jpg,8674,5,no
+HAM_0005392,ISIC_0024436,bcc,histo,80.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024436.jpg,2905,1,no
+HAM_0004230,ISIC_0024585,nv,follow_up,45.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024585.jpg,3931,5,no
+HAM_0007391,ISIC_0031926,nv,follow_up,55.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031926.jpg,3089,5,no
+HAM_0006570,ISIC_0030343,nv,follow_up,40.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030343.jpg,5736,5,no
+HAM_0005332,ISIC_0027389,nv,follow_up,45.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027389.jpg,3311,5,no
+HAM_0002479,ISIC_0029768,nv,follow_up,55.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029768.jpg,4834,5,no
+HAM_0007347,ISIC_0031054,nv,follow_up,25.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031054.jpg,5902,5,no
+HAM_0002789,ISIC_0030578,nv,follow_up,50.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030578.jpg,4182,5,no
+HAM_0001209,ISIC_0033064,nv,consensus,50.0,unknown,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033064.jpg,9625,5,no
+HAM_0000711,ISIC_0029387,nv,follow_up,80.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029387.jpg,4203,5,no
+HAM_0000501,ISIC_0031335,akiec,histo,60.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031335.jpg,9804,0,no
+HAM_0001201,ISIC_0024691,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024691.jpg,5489,5,no
+HAM_0006298,ISIC_0030613,nv,follow_up,40.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030613.jpg,4365,5,no
+HAM_0007042,ISIC_0024754,nv,follow_up,30.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024754.jpg,6082,5,no
+HAM_0005919,ISIC_0030503,nv,follow_up,60.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030503.jpg,6337,5,no
+HAM_0004689,ISIC_0029158,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029158.jpg,5099,5,no
+HAM_0006855,ISIC_0030842,nv,histo,50.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030842.jpg,8473,5,no
+HAM_0006287,ISIC_0029101,bkl,histo,50.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029101.jpg,651,2,no
+HAM_0005819,ISIC_0025111,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025111.jpg,5199,5,no
+HAM_0003124,ISIC_0031512,nv,follow_up,75.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031512.jpg,5500,5,no
+HAM_0007478,ISIC_0033040,nv,consensus,30.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033040.jpg,9483,5,no
+HAM_0003986,ISIC_0030020,nv,follow_up,30.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030020.jpg,6455,5,no
+HAM_0001771,ISIC_0030556,nv,follow_up,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030556.jpg,3987,5,no
+HAM_0000548,ISIC_0027763,nv,follow_up,55.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027763.jpg,3365,5,no
+HAM_0000644,ISIC_0027728,nv,follow_up,30.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027728.jpg,6199,5,no
+HAM_0004840,ISIC_0025273,nv,follow_up,45.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025273.jpg,5825,5,no
+HAM_0000586,ISIC_0029649,nv,follow_up,55.0,male,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029649.jpg,4778,5,no
+HAM_0004459,ISIC_0029971,nv,follow_up,55.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029971.jpg,5960,5,no
+HAM_0005449,ISIC_0030102,nv,follow_up,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030102.jpg,3050,5,no
+HAM_0001535,ISIC_0026653,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026653.jpg,4421,5,no
+HAM_0002859,ISIC_0025119,nv,follow_up,40.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025119.jpg,4170,5,no
+HAM_0003646,ISIC_0026518,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026518.jpg,3032,5,no
+HAM_0002827,ISIC_0025777,bkl,histo,80.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025777.jpg,298,2,no
+HAM_0002579,ISIC_0031683,nv,follow_up,35.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031683.jpg,5344,5,no
+HAM_0001036,ISIC_0027588,akiec,histo,50.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027588.jpg,9988,0,no
+HAM_0002081,ISIC_0029120,nv,follow_up,70.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029120.jpg,6514,5,no
+HAM_0004766,ISIC_0030462,nv,histo,40.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030462.jpg,7129,5,no
+HAM_0000292,ISIC_0031445,nv,follow_up,45.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031445.jpg,5824,5,no
+HAM_0006846,ISIC_0027199,nv,follow_up,45.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027199.jpg,6400,5,no
+HAM_0000264,ISIC_0027074,nv,follow_up,35.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027074.jpg,6413,5,no
+HAM_0000621,ISIC_0031101,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031101.jpg,5653,5,no
+HAM_0001478,ISIC_0031689,nv,follow_up,50.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031689.jpg,6605,5,no
+HAM_0002702,ISIC_0028196,nv,follow_up,35.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028196.jpg,3280,5,no
+HAM_0001291,ISIC_0024613,nv,follow_up,60.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024613.jpg,4998,5,no
+HAM_0006811,ISIC_0024794,nv,follow_up,55.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024794.jpg,4295,5,no
+HAM_0005285,ISIC_0025167,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025167.jpg,4325,5,no
+HAM_0005567,ISIC_0028485,nv,follow_up,40.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028485.jpg,5055,5,no
+HAM_0007216,ISIC_0032962,nv,histo,30.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032962.jpg,7934,5,no
+HAM_0002492,ISIC_0028875,nv,follow_up,70.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028875.jpg,4656,5,no
+HAM_0003090,ISIC_0028020,bkl,histo,50.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028020.jpg,284,2,no
+HAM_0001127,ISIC_0029307,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029307.jpg,4326,5,no
+HAM_0001724,ISIC_0027386,nv,follow_up,45.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027386.jpg,5385,5,no
+HAM_0001450,ISIC_0030771,nv,histo,45.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030771.jpg,8106,5,no
+HAM_0002072,ISIC_0027794,nv,follow_up,50.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027794.jpg,5241,5,no
+HAM_0006903,ISIC_0031487,nv,follow_up,40.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031487.jpg,5561,5,no
+HAM_0005482,ISIC_0029546,bcc,histo,45.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029546.jpg,2690,1,no
+HAM_0007432,ISIC_0025067,nv,follow_up,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025067.jpg,4777,5,no
+HAM_0005292,ISIC_0030974,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030974.jpg,3850,5,no
+HAM_0005063,ISIC_0030419,nv,follow_up,60.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030419.jpg,5234,5,no
+HAM_0006403,ISIC_0030248,nv,follow_up,40.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030248.jpg,4175,5,no
+HAM_0006755,ISIC_0025339,bkl,confocal,65.0,male,scalp,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025339.jpg,829,2,no
+HAM_0004530,ISIC_0030667,nv,follow_up,45.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030667.jpg,5142,5,no
+HAM_0004781,ISIC_0025025,nv,follow_up,35.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025025.jpg,6414,5,no
+HAM_0005654,ISIC_0032039,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032039.jpg,3740,5,no
+HAM_0005625,ISIC_0031623,nv,histo,35.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031623.jpg,8384,5,no
+HAM_0006492,ISIC_0031092,nv,histo,35.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031092.jpg,8421,5,no
+HAM_0003809,ISIC_0032402,nv,consensus,40.0,male,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032402.jpg,9535,5,no
+HAM_0000513,ISIC_0032207,mel,histo,35.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032207.jpg,2219,4,no
+HAM_0007486,ISIC_0031500,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031500.jpg,5883,5,no
+HAM_0002905,ISIC_0029026,nv,histo,40.0,male,neck,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029026.jpg,8898,5,no
+HAM_0002197,ISIC_0028709,mel,histo,50.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028709.jpg,2171,4,no
+HAM_0004336,ISIC_0031760,nv,follow_up,45.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031760.jpg,6140,5,no
+HAM_0000041,ISIC_0032211,nv,follow_up,45.0,female,scalp,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032211.jpg,3215,5,no
+HAM_0007040,ISIC_0026946,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026946.jpg,4464,5,no
+HAM_0001153,ISIC_0025849,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025849.jpg,3742,5,no
+HAM_0003561,ISIC_0034154,nv,consensus,50.0,unknown,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0034154.jpg,9609,5,no
+HAM_0004989,ISIC_0028669,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028669.jpg,6054,5,no
+HAM_0006268,ISIC_0026432,nv,histo,50.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026432.jpg,7115,5,no
+HAM_0001430,ISIC_0031088,bkl,consensus,45.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031088.jpg,1037,2,no
+HAM_0001056,ISIC_0025329,nv,follow_up,25.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025329.jpg,6090,5,no
+HAM_0003491,ISIC_0026123,nv,histo,40.0,female,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026123.jpg,9204,5,no
+HAM_0001229,ISIC_0032401,nv,follow_up,25.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032401.jpg,4976,5,no
+HAM_0005926,ISIC_0027069,mel,histo,75.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027069.jpg,1930,4,no
+HAM_0003433,ISIC_0029483,nv,follow_up,40.0,female,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029483.jpg,4601,5,no
+HAM_0004625,ISIC_0029346,nv,follow_up,40.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029346.jpg,3817,5,no
+HAM_0002369,ISIC_0027016,nv,follow_up,40.0,female,ear,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027016.jpg,4375,5,no
+HAM_0000640,ISIC_0024663,nv,follow_up,55.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024663.jpg,3943,5,no
+HAM_0003706,ISIC_0028099,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028099.jpg,6357,5,no
+HAM_0006243,ISIC_0031436,bkl,consensus,75.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031436.jpg,1029,2,no
+HAM_0006055,ISIC_0031456,nv,follow_up,75.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031456.jpg,6583,5,no
+HAM_0004587,ISIC_0034181,nv,consensus,55.0,male,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0034181.jpg,7979,5,no
+HAM_0005184,ISIC_0029644,bcc,histo,40.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029644.jpg,2847,1,no
+HAM_0002636,ISIC_0031782,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031782.jpg,4536,5,no
+HAM_0006581,ISIC_0026231,nv,histo,35.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026231.jpg,8923,5,no
+HAM_0007220,ISIC_0025867,bkl,histo,60.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025867.jpg,288,2,no
+HAM_0000414,ISIC_0032451,nv,follow_up,65.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032451.jpg,5046,5,no
+HAM_0006241,ISIC_0031379,nv,histo,40.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031379.jpg,9163,5,no
+HAM_0005669,ISIC_0024949,bcc,histo,75.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024949.jpg,2825,1,no
+HAM_0004105,ISIC_0030007,bkl,histo,85.0,female,hand,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030007.jpg,444,2,no
+HAM_0004611,ISIC_0027716,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027716.jpg,6303,5,no
+HAM_0001688,ISIC_0031049,nv,histo,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031049.jpg,8714,5,no
+HAM_0005974,ISIC_0031395,nv,consensus,80.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031395.jpg,9394,5,no
+HAM_0000568,ISIC_0026990,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026990.jpg,6106,5,no
+HAM_0002637,ISIC_0029376,nv,follow_up,30.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029376.jpg,5930,5,no
+HAM_0004320,ISIC_0027901,nv,follow_up,50.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027901.jpg,4110,5,no
+HAM_0003388,ISIC_0027176,nv,follow_up,30.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027176.jpg,6200,5,no
+HAM_0001392,ISIC_0030411,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030411.jpg,3446,5,no
+HAM_0006624,ISIC_0027595,bcc,histo,40.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027595.jpg,2932,1,no
+HAM_0005165,ISIC_0030108,nv,follow_up,50.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030108.jpg,6627,5,no
+HAM_0002227,ISIC_0024786,bkl,histo,70.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024786.jpg,760,2,no
+HAM_0005419,ISIC_0030524,nv,follow_up,35.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030524.jpg,3771,5,no
+HAM_0003304,ISIC_0029367,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029367.jpg,3869,5,no
+HAM_0004932,ISIC_0032212,nv,follow_up,45.0,female,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032212.jpg,2976,5,no
+HAM_0002101,ISIC_0029398,nv,follow_up,35.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029398.jpg,4805,5,no
+HAM_0002995,ISIC_0028886,nv,follow_up,60.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028886.jpg,5112,5,no
+HAM_0005253,ISIC_0026715,nv,follow_up,55.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026715.jpg,3928,5,no
+HAM_0004880,ISIC_0028583,bcc,histo,65.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028583.jpg,2743,1,no
+HAM_0001232,ISIC_0026614,bkl,histo,45.0,male,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026614.jpg,565,2,no
+HAM_0003446,ISIC_0027201,nv,histo,30.0,male,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027201.jpg,8519,5,no
+HAM_0000424,ISIC_0031328,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031328.jpg,5743,5,no
+HAM_0000785,ISIC_0027585,nv,follow_up,55.0,female,neck,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027585.jpg,3139,5,no
+HAM_0003654,ISIC_0026283,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026283.jpg,3257,5,no
+HAM_0005068,ISIC_0026156,bcc,histo,80.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026156.jpg,2760,1,no
+HAM_0005623,ISIC_0030616,mel,histo,80.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030616.jpg,2122,4,no
+HAM_0007328,ISIC_0030684,nv,follow_up,50.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030684.jpg,4277,5,no
+HAM_0000551,ISIC_0025120,nv,follow_up,45.0,female,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025120.jpg,3424,5,no
+HAM_0005424,ISIC_0025052,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025052.jpg,3352,5,no
+HAM_0004186,ISIC_0032759,nv,consensus,40.0,female,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032759.jpg,9583,5,no
+HAM_0003596,ISIC_0032194,bcc,histo,45.0,male,neck,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032194.jpg,2763,1,no
+HAM_0005941,ISIC_0029295,nv,follow_up,40.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029295.jpg,6021,5,no
+HAM_0005156,ISIC_0033330,nv,consensus,50.0,unknown,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033330.jpg,9624,5,no
+HAM_0003238,ISIC_0031157,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031157.jpg,3285,5,no
+HAM_0003863,ISIC_0027879,nv,follow_up,40.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027879.jpg,4879,5,no
+HAM_0007261,ISIC_0031686,bkl,histo,65.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031686.jpg,421,2,no
+HAM_0001714,ISIC_0032354,nv,follow_up,30.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032354.jpg,6359,5,no
+HAM_0006513,ISIC_0030783,bkl,histo,70.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030783.jpg,392,2,no
+HAM_0001899,ISIC_0031549,nv,follow_up,45.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031549.jpg,5193,5,no
+HAM_0000511,ISIC_0026669,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026669.jpg,6101,5,no
+HAM_0005604,ISIC_0024464,nv,follow_up,35.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024464.jpg,3379,5,no
+HAM_0000453,ISIC_0025330,bkl,consensus,50.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025330.jpg,1047,2,no
+HAM_0002612,ISIC_0031180,nv,follow_up,35.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031180.jpg,5338,5,no
+HAM_0006713,ISIC_0030527,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030527.jpg,4845,5,no
+HAM_0005923,ISIC_0031419,nv,follow_up,55.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031419.jpg,5029,5,no
+HAM_0003576,ISIC_0027106,nv,follow_up,45.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027106.jpg,3552,5,no
+HAM_0006924,ISIC_0032065,nv,histo,40.0,female,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032065.jpg,8978,5,no
+HAM_0006206,ISIC_0030438,nv,follow_up,40.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030438.jpg,5126,5,no
+HAM_0003974,ISIC_0026512,nv,histo,30.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026512.jpg,8554,5,no
+HAM_0005930,ISIC_0031484,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031484.jpg,6238,5,no
+HAM_0006776,ISIC_0028661,nv,follow_up,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028661.jpg,4780,5,no
+HAM_0004298,ISIC_0025648,nv,follow_up,40.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025648.jpg,4340,5,no
+HAM_0005731,ISIC_0024920,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024920.jpg,4391,5,no
+HAM_0003348,ISIC_0031799,df,consensus,70.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031799.jpg,1200,3,no
+HAM_0002237,ISIC_0028053,nv,follow_up,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028053.jpg,6408,5,no
+HAM_0001184,ISIC_0028330,nv,follow_up,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028330.jpg,5514,5,no
+HAM_0004041,ISIC_0026375,nv,follow_up,50.0,female,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026375.jpg,5939,5,no
+HAM_0007149,ISIC_0025304,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025304.jpg,5315,5,no
+HAM_0006004,ISIC_0027702,mel,histo,70.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027702.jpg,2089,4,no
+HAM_0005890,ISIC_0027653,nv,follow_up,60.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027653.jpg,4127,5,no
+HAM_0004734,ISIC_0026396,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026396.jpg,5935,5,no
+HAM_0006289,ISIC_0031835,nv,follow_up,70.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031835.jpg,6171,5,no
+HAM_0000592,ISIC_0030781,nv,follow_up,50.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030781.jpg,4237,5,no
+HAM_0002228,ISIC_0032035,nv,histo,40.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032035.jpg,9031,5,no
+HAM_0002203,ISIC_0031391,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031391.jpg,4552,5,no
+HAM_0005234,ISIC_0027347,nv,follow_up,45.0,female,genital,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027347.jpg,2990,5,no
+HAM_0003930,ISIC_0028221,nv,follow_up,50.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028221.jpg,4225,5,no
+HAM_0000658,ISIC_0031986,bcc,histo,60.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031986.jpg,2913,1,no
+HAM_0000983,ISIC_0033490,bkl,consensus,50.0,unknown,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033490.jpg,972,2,no
+HAM_0002258,ISIC_0029220,bcc,histo,80.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029220.jpg,2912,1,no
+HAM_0005596,ISIC_0027706,bkl,histo,30.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027706.jpg,479,2,no
+HAM_0005917,ISIC_0032272,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032272.jpg,4222,5,no
+HAM_0005559,ISIC_0032174,bcc,histo,75.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032174.jpg,2756,1,no
+HAM_0002294,ISIC_0025221,nv,follow_up,45.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025221.jpg,3321,5,no
+HAM_0004160,ISIC_0029066,nv,follow_up,35.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029066.jpg,6412,5,no
+HAM_0001970,ISIC_0031136,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031136.jpg,6622,5,no
+HAM_0002035,ISIC_0024989,nv,follow_up,45.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024989.jpg,3968,5,no
+HAM_0002129,ISIC_0025903,df,consensus,60.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025903.jpg,1191,3,no
+HAM_0000346,ISIC_0027518,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027518.jpg,4677,5,no
+HAM_0006526,ISIC_0026671,nv,histo,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026671.jpg,8984,5,no
+HAM_0005688,ISIC_0027186,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027186.jpg,6665,5,no
+HAM_0007164,ISIC_0025972,nv,histo,75.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025972.jpg,8081,5,no
+HAM_0001510,ISIC_0028100,bkl,histo,60.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028100.jpg,488,2,no
+HAM_0006992,ISIC_0029829,nv,follow_up,60.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029829.jpg,3093,5,no
+HAM_0002980,ISIC_0030395,nv,follow_up,40.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030395.jpg,4820,5,no
+HAM_0001112,ISIC_0024359,nv,follow_up,40.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024359.jpg,6347,5,no
+HAM_0005105,ISIC_0027377,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027377.jpg,6110,5,no
+HAM_0000677,ISIC_0025494,nv,follow_up,55.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025494.jpg,4915,5,no
+HAM_0003528,ISIC_0028575,nv,follow_up,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028575.jpg,5959,5,no
+HAM_0005401,ISIC_0029998,nv,follow_up,75.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029998.jpg,3108,5,no
+HAM_0000401,ISIC_0031135,nv,follow_up,55.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031135.jpg,4757,5,no
+HAM_0002023,ISIC_0028540,nv,histo,25.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028540.jpg,8103,5,no
+HAM_0002776,ISIC_0026143,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026143.jpg,4594,5,no
+HAM_0006375,ISIC_0026114,nv,follow_up,50.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026114.jpg,3661,5,no
+HAM_0002749,ISIC_0025066,bkl,histo,60.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025066.jpg,730,2,no
+HAM_0006497,ISIC_0027302,mel,histo,35.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027302.jpg,2025,4,no
+HAM_0002149,ISIC_0033042,mel,histo,60.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033042.jpg,1706,4,no
+HAM_0003100,ISIC_0028976,nv,follow_up,70.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028976.jpg,4559,5,no
+HAM_0003682,ISIC_0031630,bkl,histo,55.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031630.jpg,636,2,no
+HAM_0004649,ISIC_0031373,nv,follow_up,60.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031373.jpg,4381,5,no
+HAM_0006616,ISIC_0031794,nv,histo,85.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031794.jpg,9160,5,no
+HAM_0006807,ISIC_0031341,nv,follow_up,40.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031341.jpg,5705,5,no
+HAM_0004586,ISIC_0033329,nv,consensus,55.0,male,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033329.jpg,7978,5,no
+HAM_0001555,ISIC_0027236,nv,histo,35.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027236.jpg,8463,5,no
+HAM_0002048,ISIC_0029137,nv,follow_up,70.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029137.jpg,4761,5,no
+HAM_0004190,ISIC_0033039,nv,consensus,40.0,female,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033039.jpg,9567,5,no
+HAM_0000716,ISIC_0029801,bkl,consensus,70.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029801.jpg,1002,2,no
+HAM_0000780,ISIC_0027453,nv,follow_up,80.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027453.jpg,4003,5,no
+HAM_0006234,ISIC_0033341,nv,consensus,60.0,male,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033341.jpg,9552,5,no
+HAM_0003255,ISIC_0026172,nv,follow_up,50.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026172.jpg,3147,5,no
+HAM_0002709,ISIC_0025773,nv,follow_up,70.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025773.jpg,4650,5,no
+HAM_0001293,ISIC_0030062,nv,follow_up,45.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030062.jpg,5693,5,no
+HAM_0007493,ISIC_0030931,nv,follow_up,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030931.jpg,5086,5,no
+HAM_0003817,ISIC_0032800,nv,consensus,40.0,male,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032800.jpg,9543,5,no
+HAM_0004887,ISIC_0024717,nv,follow_up,35.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024717.jpg,6637,5,no
+HAM_0000726,ISIC_0030670,nv,follow_up,65.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030670.jpg,6294,5,no
+HAM_0001915,ISIC_0025813,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025813.jpg,3243,5,no
+HAM_0001574,ISIC_0031859,nv,follow_up,75.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031859.jpg,5425,5,no
+HAM_0004794,ISIC_0027481,nv,follow_up,65.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027481.jpg,5352,5,no
+HAM_0003393,ISIC_0032113,bkl,consensus,45.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032113.jpg,982,2,no
+HAM_0002034,ISIC_0027954,bkl,consensus,5.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027954.jpg,1035,2,no
+HAM_0000277,ISIC_0029182,nv,histo,60.0,male,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029182.jpg,8965,5,no
+HAM_0006537,ISIC_0029815,nv,follow_up,35.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029815.jpg,3279,5,no
+HAM_0007150,ISIC_0028680,vasc,consensus,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028680.jpg,2418,6,no
+HAM_0000665,ISIC_0030259,nv,follow_up,60.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030259.jpg,5861,5,no
+HAM_0002532,ISIC_0026615,nv,histo,85.0,male,scalp,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026615.jpg,8489,5,no
+HAM_0006400,ISIC_0031741,mel,histo,45.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031741.jpg,1889,4,no
+HAM_0006012,ISIC_0029240,nv,follow_up,25.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029240.jpg,4981,5,no
+HAM_0004654,ISIC_0027130,mel,histo,70.0,male,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027130.jpg,2052,4,no
+HAM_0003047,ISIC_0026505,nv,follow_up,40.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026505.jpg,4370,5,no
+HAM_0002555,ISIC_0032398,nv,follow_up,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032398.jpg,3986,5,no
+HAM_0003085,ISIC_0027809,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027809.jpg,5524,5,no
+HAM_0006005,ISIC_0029489,bcc,histo,85.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029489.jpg,2764,1,no
+HAM_0001875,ISIC_0031231,nv,follow_up,40.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031231.jpg,3851,5,no
+HAM_0004606,ISIC_0027273,nv,follow_up,70.0,male,neck,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027273.jpg,4654,5,no
+HAM_0001362,ISIC_0025838,bkl,histo,75.0,male,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025838.jpg,320,2,no
+HAM_0004107,ISIC_0029769,nv,follow_up,40.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029769.jpg,5248,5,no
+HAM_0001387,ISIC_0024879,nv,follow_up,45.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024879.jpg,3422,5,no
+HAM_0002221,ISIC_0026255,nv,follow_up,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026255.jpg,3072,5,no
+HAM_0006804,ISIC_0028341,nv,follow_up,45.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028341.jpg,6562,5,no
+HAM_0001019,ISIC_0026377,nv,follow_up,75.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026377.jpg,4495,5,no
+HAM_0003071,ISIC_0026000,nv,follow_up,80.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026000.jpg,3995,5,no
+HAM_0007501,ISIC_0030780,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030780.jpg,6215,5,no
+HAM_0001921,ISIC_0032205,nv,follow_up,45.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032205.jpg,6667,5,no
+HAM_0005936,ISIC_0024921,nv,follow_up,60.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024921.jpg,5231,5,no
+HAM_0002188,ISIC_0032196,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032196.jpg,4592,5,no
+HAM_0000632,ISIC_0031070,nv,histo,25.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031070.jpg,8450,5,no
+HAM_0000100,ISIC_0024914,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024914.jpg,5645,5,no
+HAM_0002472,ISIC_0025696,akiec,histo,60.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025696.jpg,9744,0,no
+HAM_0002719,ISIC_0029033,mel,histo,30.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029033.jpg,2064,4,no
+HAM_0002633,ISIC_0031525,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031525.jpg,4473,5,no
+HAM_0000333,ISIC_0029098,nv,follow_up,40.0,male,hand,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029098.jpg,6442,5,no
+HAM_0004306,ISIC_0032056,nv,follow_up,65.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032056.jpg,3950,5,no
+HAM_0007330,ISIC_0024521,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024521.jpg,5680,5,no
+HAM_0004426,ISIC_0026378,bkl,histo,50.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026378.jpg,559,2,no
+HAM_0002091,ISIC_0025857,nv,follow_up,80.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025857.jpg,5356,5,no
+HAM_0003338,ISIC_0029722,nv,follow_up,35.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029722.jpg,4448,5,no
+HAM_0005440,ISIC_0027139,bkl,histo,65.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027139.jpg,293,2,no
+HAM_0006737,ISIC_0029302,bkl,histo,45.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029302.jpg,666,2,no
+HAM_0001422,ISIC_0029414,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029414.jpg,4737,5,no
+HAM_0003758,ISIC_0028581,nv,histo,25.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028581.jpg,8166,5,no
+HAM_0000452,ISIC_0029048,bkl,consensus,45.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029048.jpg,1074,2,no
+HAM_0006179,ISIC_0030662,nv,follow_up,40.0,male,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030662.jpg,5972,5,no
+HAM_0004254,ISIC_0027030,mel,histo,65.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027030.jpg,2069,4,no
+HAM_0000329,ISIC_0031185,nv,follow_up,35.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031185.jpg,3276,5,no
+HAM_0006141,ISIC_0024603,nv,follow_up,65.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024603.jpg,4859,5,no
+HAM_0003298,ISIC_0031535,nv,follow_up,50.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031535.jpg,4260,5,no
+HAM_0002621,ISIC_0028047,nv,follow_up,35.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028047.jpg,6071,5,no
+HAM_0005714,ISIC_0026308,nv,follow_up,55.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026308.jpg,3991,5,no
+HAM_0001425,ISIC_0029701,nv,follow_up,40.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029701.jpg,3393,5,no
+HAM_0002469,ISIC_0029419,nv,follow_up,55.0,female,genital,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029419.jpg,4487,5,no
+HAM_0000471,ISIC_0031656,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031656.jpg,4049,5,no
+HAM_0002672,ISIC_0025948,akiec,histo,75.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025948.jpg,9708,0,no
+HAM_0000998,ISIC_0027544,bcc,histo,20.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027544.jpg,2608,1,no
+HAM_0003997,ISIC_0030537,nv,histo,45.0,female,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030537.jpg,8054,5,no
+HAM_0006761,ISIC_0029866,nv,follow_up,45.0,male,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029866.jpg,4638,5,no
+HAM_0006096,ISIC_0025190,nv,follow_up,55.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025190.jpg,4824,5,no
+HAM_0007260,ISIC_0028336,bkl,histo,60.0,male,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028336.jpg,319,2,no
+HAM_0004064,ISIC_0024399,nv,follow_up,50.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024399.jpg,4850,5,no
+HAM_0006639,ISIC_0028733,nv,follow_up,45.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028733.jpg,5840,5,no
+HAM_0005372,ISIC_0030476,nv,follow_up,55.0,female,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030476.jpg,5186,5,no
+HAM_0003233,ISIC_0031571,nv,follow_up,40.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031571.jpg,3450,5,no
+HAM_0002758,ISIC_0027575,nv,follow_up,45.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027575.jpg,3736,5,no
+HAM_0002951,ISIC_0024341,nv,follow_up,25.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024341.jpg,5905,5,no
+HAM_0000485,ISIC_0024959,nv,histo,45.0,male,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024959.jpg,8702,5,no
+HAM_0002138,ISIC_0027834,nv,follow_up,45.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027834.jpg,3289,5,no
+HAM_0003515,ISIC_0025862,nv,follow_up,55.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025862.jpg,6323,5,no
+HAM_0001850,ISIC_0030947,nv,follow_up,45.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030947.jpg,4418,5,no
+HAM_0006809,ISIC_0031690,nv,follow_up,40.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031690.jpg,3412,5,no
+HAM_0007083,ISIC_0027959,nv,histo,85.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027959.jpg,9158,5,no
+HAM_0001627,ISIC_0032153,nv,follow_up,45.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032153.jpg,3211,5,no
+HAM_0000601,ISIC_0026578,nv,follow_up,40.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026578.jpg,6540,5,no
+HAM_0002598,ISIC_0033873,nv,consensus,25.0,male,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033873.jpg,8035,5,no
+HAM_0006601,ISIC_0031511,bkl,consensus,80.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031511.jpg,1011,2,no
+HAM_0002334,ISIC_0027786,bcc,histo,55.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027786.jpg,2614,1,no
+HAM_0006749,ISIC_0029198,nv,follow_up,65.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029198.jpg,6073,5,no
+HAM_0006438,ISIC_0033722,bkl,consensus,50.0,female,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033722.jpg,908,2,no
+HAM_0004033,ISIC_0027452,akiec,histo,70.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027452.jpg,9963,0,no
+HAM_0004652,ISIC_0024583,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024583.jpg,4596,5,no
+HAM_0003585,ISIC_0029583,nv,histo,75.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029583.jpg,8503,5,no
+HAM_0007130,ISIC_0027395,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027395.jpg,6107,5,no
+HAM_0004031,ISIC_0029517,nv,follow_up,60.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029517.jpg,4388,5,no
+HAM_0007170,ISIC_0025483,nv,follow_up,40.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025483.jpg,6272,5,no
+HAM_0000128,ISIC_0024968,nv,follow_up,50.0,male,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024968.jpg,3020,5,no
+HAM_0000422,ISIC_0027664,nv,follow_up,40.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027664.jpg,6019,5,no
+HAM_0003643,ISIC_0027923,nv,follow_up,50.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027923.jpg,5215,5,no
+HAM_0007031,ISIC_0025616,mel,histo,70.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025616.jpg,2301,4,no
+HAM_0003624,ISIC_0025608,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025608.jpg,4854,5,no
+HAM_0000981,ISIC_0024311,nv,follow_up,75.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024311.jpg,4497,5,no
+HAM_0005367,ISIC_0029743,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029743.jpg,6139,5,no
+HAM_0007531,ISIC_0030837,nv,follow_up,45.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030837.jpg,4414,5,no
+HAM_0004834,ISIC_0025328,nv,follow_up,20.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025328.jpg,3598,5,no
+HAM_0004208,ISIC_0033892,nv,consensus,40.0,female,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033892.jpg,9572,5,no
+HAM_0003262,ISIC_0026212,akiec,histo,45.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026212.jpg,9837,0,no
+HAM_0003394,ISIC_0029405,nv,histo,25.0,male,genital,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029405.jpg,7254,5,no
+HAM_0004772,ISIC_0027223,nv,follow_up,35.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027223.jpg,6582,5,no
+HAM_0000921,ISIC_0026098,nv,follow_up,55.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026098.jpg,3227,5,no
+HAM_0006819,ISIC_0025590,nv,follow_up,40.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025590.jpg,5710,5,no
+HAM_0005782,ISIC_0026906,nv,follow_up,55.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026906.jpg,4221,5,no
+HAM_0006277,ISIC_0031428,bkl,consensus,55.0,male,scalp,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031428.jpg,916,2,no
+HAM_0001102,ISIC_0029903,nv,follow_up,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029903.jpg,4527,5,no
+HAM_0000991,ISIC_0028275,nv,follow_up,30.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028275.jpg,4292,5,no
+HAM_0000115,ISIC_0030745,nv,follow_up,75.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030745.jpg,5246,5,no
+HAM_0003633,ISIC_0030280,akiec,histo,70.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030280.jpg,9863,0,no
+HAM_0007192,ISIC_0030558,nv,follow_up,35.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030558.jpg,5807,5,no
+HAM_0000606,ISIC_0030109,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030109.jpg,6621,5,no
+HAM_0005262,ISIC_0030488,bkl,consensus,70.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030488.jpg,1088,2,no
+HAM_0004358,ISIC_0025393,nv,follow_up,25.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025393.jpg,6165,5,no
+HAM_0006966,ISIC_0028614,nv,follow_up,30.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028614.jpg,6372,5,no
+HAM_0002429,ISIC_0028139,nv,histo,35.0,female,hand,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028139.jpg,8893,5,no
+HAM_0004535,ISIC_0024364,nv,follow_up,45.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024364.jpg,3026,5,no
+HAM_0000481,ISIC_0028634,nv,follow_up,60.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028634.jpg,4986,5,no
+HAM_0002308,ISIC_0027193,nv,follow_up,55.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027193.jpg,4760,5,no
+HAM_0007600,ISIC_0025375,nv,follow_up,35.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025375.jpg,3546,5,no
+HAM_0006339,ISIC_0031279,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031279.jpg,3613,5,no
+HAM_0006810,ISIC_0030546,nv,histo,20.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030546.jpg,7212,5,no
+HAM_0006212,ISIC_0029721,nv,follow_up,70.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029721.jpg,4252,5,no
+HAM_0007610,ISIC_0030855,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030855.jpg,4568,5,no
+HAM_0002531,ISIC_0027467,nv,follow_up,35.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027467.jpg,3526,5,no
+HAM_0007292,ISIC_0031626,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031626.jpg,6094,5,no
+HAM_0000826,ISIC_0027362,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027362.jpg,4929,5,no
+HAM_0006410,ISIC_0027449,nv,follow_up,45.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027449.jpg,5177,5,no
+HAM_0007333,ISIC_0033614,nv,consensus,40.0,male,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033614.jpg,9446,5,no
+HAM_0002762,ISIC_0029458,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029458.jpg,4634,5,no
+HAM_0005916,ISIC_0027556,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027556.jpg,5491,5,no
+HAM_0006058,ISIC_0028911,nv,follow_up,40.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028911.jpg,4396,5,no
+HAM_0002608,ISIC_0026484,nv,follow_up,40.0,female,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026484.jpg,4660,5,no
+HAM_0003740,ISIC_0026568,nv,follow_up,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026568.jpg,5999,5,no
+HAM_0002805,ISIC_0031722,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031722.jpg,5921,5,no
+HAM_0004346,ISIC_0033577,nv,consensus,40.0,female,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033577.jpg,9526,5,no
+HAM_0003992,ISIC_0028821,nv,follow_up,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028821.jpg,3712,5,no
+HAM_0004565,ISIC_0027561,mel,histo,70.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027561.jpg,1992,4,no
+HAM_0006393,ISIC_0029189,nv,follow_up,40.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029189.jpg,3939,5,no
+HAM_0002390,ISIC_0029439,vasc,consensus,50.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029439.jpg,2409,6,no
+HAM_0006959,ISIC_0032286,nv,follow_up,35.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032286.jpg,5170,5,no
+HAM_0002949,ISIC_0030761,nv,follow_up,80.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030761.jpg,3536,5,no
+HAM_0003929,ISIC_0027792,nv,follow_up,75.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027792.jpg,5429,5,no
+HAM_0002421,ISIC_0028556,bcc,histo,55.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028556.jpg,2788,1,no
+HAM_0000247,ISIC_0025132,mel,histo,80.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025132.jpg,2084,4,no
+HAM_0002095,ISIC_0026244,nv,follow_up,50.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026244.jpg,4262,5,no
+HAM_0000699,ISIC_0031575,nv,follow_up,50.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031575.jpg,3008,5,no
+HAM_0003702,ISIC_0029800,nv,follow_up,35.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029800.jpg,5769,5,no
+HAM_0005580,ISIC_0029235,bkl,consensus,80.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029235.jpg,861,2,no
+HAM_0005128,ISIC_0025549,nv,follow_up,55.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025549.jpg,4219,5,no
+HAM_0006155,ISIC_0029728,nv,histo,35.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029728.jpg,7108,5,no
+HAM_0004598,ISIC_0030345,nv,follow_up,50.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030345.jpg,5377,5,no
+HAM_0007001,ISIC_0026573,nv,histo,60.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026573.jpg,8561,5,no
+HAM_0007111,ISIC_0025715,nv,follow_up,40.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025715.jpg,5625,5,no
+HAM_0005293,ISIC_0025342,nv,follow_up,40.0,male,hand,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025342.jpg,5566,5,no
+HAM_0005920,ISIC_0026727,nv,follow_up,80.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026727.jpg,4200,5,no
+HAM_0002186,ISIC_0028463,mel,histo,60.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028463.jpg,1951,4,no
+HAM_0001159,ISIC_0026533,nv,follow_up,45.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026533.jpg,3933,5,no
+HAM_0003442,ISIC_0027929,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027929.jpg,6401,5,no
+HAM_0005448,ISIC_0024707,akiec,histo,60.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024707.jpg,9777,0,no
+HAM_0000797,ISIC_0026039,nv,follow_up,50.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026039.jpg,3119,5,no
+HAM_0005380,ISIC_0027464,nv,follow_up,40.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027464.jpg,6242,5,no
+HAM_0006459,ISIC_0033011,nv,consensus,70.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033011.jpg,9396,5,no
+HAM_0000131,ISIC_0030769,nv,follow_up,35.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030769.jpg,4542,5,no
+HAM_0006428,ISIC_0030862,nv,follow_up,35.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030862.jpg,3539,5,no
+HAM_0003611,ISIC_0031699,nv,follow_up,75.0,male,hand,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031699.jpg,3521,5,no
+HAM_0001089,ISIC_0029941,nv,follow_up,40.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029941.jpg,4899,5,no
+HAM_0005489,ISIC_0033851,nv,histo,60.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033851.jpg,8015,5,no
+HAM_0007271,ISIC_0027862,nv,follow_up,30.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027862.jpg,5977,5,no
+HAM_0006023,ISIC_0025002,nv,follow_up,35.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025002.jpg,6390,5,no
+HAM_0006953,ISIC_0026175,nv,follow_up,45.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026175.jpg,3437,5,no
+HAM_0001695,ISIC_0028752,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028752.jpg,4467,5,no
+HAM_0002230,ISIC_0026243,nv,follow_up,5.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026243.jpg,3764,5,no
+HAM_0002045,ISIC_0029973,df,consensus,60.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029973.jpg,1198,3,no
+HAM_0006271,ISIC_0027572,nv,follow_up,55.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027572.jpg,3370,5,no
+HAM_0002851,ISIC_0026915,nv,follow_up,55.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026915.jpg,3825,5,no
+HAM_0005204,ISIC_0024749,nv,follow_up,70.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024749.jpg,4561,5,no
+HAM_0002848,ISIC_0027598,df,consensus,60.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027598.jpg,1199,3,no
+HAM_0006313,ISIC_0026926,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026926.jpg,5584,5,no
+HAM_0002822,ISIC_0026863,nv,follow_up,45.0,male,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026863.jpg,5717,5,no
+HAM_0001495,ISIC_0024913,akiec,histo,85.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024913.jpg,9703,0,no
+HAM_0006994,ISIC_0026987,nv,histo,30.0,male,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026987.jpg,8518,5,no
+HAM_0006919,ISIC_0031724,nv,follow_up,50.0,male,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031724.jpg,4187,5,no
+HAM_0000219,ISIC_0030550,nv,follow_up,50.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030550.jpg,3269,5,no
+HAM_0003903,ISIC_0028536,nv,follow_up,40.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028536.jpg,6126,5,no
+HAM_0002362,ISIC_0025307,nv,follow_up,40.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025307.jpg,4728,5,no
+HAM_0003821,ISIC_0026588,nv,histo,60.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026588.jpg,8647,5,no
+HAM_0001460,ISIC_0025637,akiec,histo,75.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025637.jpg,9831,0,no
+HAM_0006662,ISIC_0030457,nv,follow_up,45.0,female,genital,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030457.jpg,3337,5,no
+HAM_0007508,ISIC_0025763,nv,histo,50.0,male,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025763.jpg,9165,5,no
+HAM_0001449,ISIC_0028967,nv,follow_up,45.0,female,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028967.jpg,3441,5,no
+HAM_0002322,ISIC_0027912,nv,follow_up,50.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027912.jpg,3259,5,no
+HAM_0000664,ISIC_0029535,nv,follow_up,60.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029535.jpg,5430,5,no
+HAM_0001266,ISIC_0029909,mel,histo,75.0,female,ear,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029909.jpg,1500,4,no
+HAM_0002412,ISIC_0026287,nv,follow_up,35.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026287.jpg,5348,5,no
+HAM_0002635,ISIC_0029364,nv,follow_up,70.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029364.jpg,4422,5,no
+HAM_0005011,ISIC_0026393,vasc,consensus,80.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026393.jpg,2428,6,no
+HAM_0003953,ISIC_0027158,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027158.jpg,6396,5,no
+HAM_0003436,ISIC_0027940,nv,follow_up,40.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027940.jpg,4796,5,no
+HAM_0006680,ISIC_0028458,nv,follow_up,40.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028458.jpg,5622,5,no
+HAM_0001236,ISIC_0030615,nv,histo,60.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030615.jpg,8214,5,no
+HAM_0000935,ISIC_0027399,nv,follow_up,50.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027399.jpg,5297,5,no
+HAM_0002944,ISIC_0028135,nv,histo,45.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028135.jpg,8493,5,no
+HAM_0000052,ISIC_0029890,nv,follow_up,40.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029890.jpg,5854,5,no
+HAM_0004223,ISIC_0025632,nv,follow_up,40.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025632.jpg,4582,5,no
+HAM_0006817,ISIC_0030269,nv,follow_up,65.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030269.jpg,3448,5,no
+HAM_0002968,ISIC_0027446,nv,follow_up,40.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027446.jpg,5700,5,no
+HAM_0001867,ISIC_0030136,nv,follow_up,55.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030136.jpg,6257,5,no
+HAM_0002892,ISIC_0032469,nv,follow_up,30.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032469.jpg,4641,5,no
+HAM_0000445,ISIC_0032010,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032010.jpg,5010,5,no
+HAM_0005702,ISIC_0030381,nv,follow_up,45.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030381.jpg,5333,5,no
+HAM_0000098,ISIC_0029716,nv,follow_up,35.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029716.jpg,5871,5,no
+HAM_0006038,ISIC_0029969,nv,follow_up,50.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029969.jpg,5321,5,no
+HAM_0007512,ISIC_0028546,nv,follow_up,50.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028546.jpg,3361,5,no
+HAM_0000368,ISIC_0027111,nv,follow_up,65.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027111.jpg,3777,5,no
+HAM_0003787,ISIC_0030630,bkl,consensus,70.0,male,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030630.jpg,913,2,no
+HAM_0005334,ISIC_0031298,bcc,histo,75.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031298.jpg,2927,1,no
+HAM_0000760,ISIC_0025318,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025318.jpg,3786,5,no
+HAM_0006626,ISIC_0029914,mel,histo,60.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029914.jpg,1955,4,no
+HAM_0005946,ISIC_0026368,nv,follow_up,55.0,male,genital,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026368.jpg,3988,5,no
+HAM_0002895,ISIC_0029578,df,histo,60.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029578.jpg,1133,3,no
+HAM_0004225,ISIC_0026029,nv,histo,25.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026029.jpg,8755,5,no
+HAM_0000818,ISIC_0029611,nv,follow_up,55.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029611.jpg,4916,5,no
+HAM_0000972,ISIC_0031605,nv,follow_up,60.0,male,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031605.jpg,5849,5,no
+HAM_0004395,ISIC_0025206,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025206.jpg,3153,5,no
+HAM_0004751,ISIC_0026776,nv,follow_up,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026776.jpg,6180,5,no
+HAM_0004307,ISIC_0031714,nv,follow_up,70.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031714.jpg,3860,5,no
+HAM_0000209,ISIC_0024776,nv,follow_up,40.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024776.jpg,3836,5,no
+HAM_0006159,ISIC_0028977,bkl,consensus,50.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028977.jpg,7100,2,no
+HAM_0005912,ISIC_0027028,nv,follow_up,40.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027028.jpg,4792,5,no
+HAM_0000817,ISIC_0025174,nv,follow_up,55.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025174.jpg,4765,5,no
+HAM_0004001,ISIC_0029996,nv,follow_up,60.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029996.jpg,6339,5,no
+HAM_0006956,ISIC_0030547,nv,follow_up,35.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030547.jpg,3550,5,no
+HAM_0001537,ISIC_0026467,vasc,consensus,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026467.jpg,2455,6,no
+HAM_0006797,ISIC_0025754,nv,follow_up,65.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025754.jpg,4490,5,no
+HAM_0007539,ISIC_0026875,nv,follow_up,35.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026875.jpg,3720,5,no
+HAM_0005327,ISIC_0031703,nv,histo,30.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031703.jpg,8154,5,no
+HAM_0006331,ISIC_0029229,nv,follow_up,40.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029229.jpg,6118,5,no
+HAM_0004061,ISIC_0029925,nv,follow_up,40.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029925.jpg,4649,5,no
+HAM_0000746,ISIC_0027023,bkl,histo,60.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027023.jpg,95,2,no
+HAM_0000652,ISIC_0028597,nv,follow_up,40.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028597.jpg,3449,5,no
+HAM_0001922,ISIC_0031874,akiec,histo,65.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031874.jpg,9728,0,no
+HAM_0005387,ISIC_0026488,nv,histo,30.0,male,neck,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026488.jpg,8989,5,no
+HAM_0004819,ISIC_0028975,nv,follow_up,40.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028975.jpg,3392,5,no
+HAM_0001551,ISIC_0027420,mel,histo,60.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027420.jpg,2117,4,no
+HAM_0006414,ISIC_0026485,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026485.jpg,5980,5,no
+HAM_0002468,ISIC_0028018,nv,follow_up,40.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028018.jpg,5782,5,no
+HAM_0006674,ISIC_0029280,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029280.jpg,5679,5,no
+HAM_0007394,ISIC_0030864,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030864.jpg,5316,5,no
+HAM_0005028,ISIC_0031190,nv,follow_up,55.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031190.jpg,3779,5,no
+HAM_0003531,ISIC_0031999,mel,histo,40.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031999.jpg,2018,4,no
+HAM_0005501,ISIC_0025711,bcc,histo,80.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025711.jpg,2805,1,no
+HAM_0007053,ISIC_0024487,nv,follow_up,40.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024487.jpg,5815,5,no
+HAM_0007523,ISIC_0026461,nv,follow_up,55.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026461.jpg,4525,5,no
+HAM_0001874,ISIC_0024601,nv,follow_up,40.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024601.jpg,4602,5,no
+HAM_0007257,ISIC_0025537,nv,follow_up,50.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025537.jpg,5265,5,no
+HAM_0001594,ISIC_0025311,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025311.jpg,2994,5,no
+HAM_0002413,ISIC_0032543,nv,consensus,30.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032543.jpg,9485,5,no
+HAM_0006395,ISIC_0025934,nv,follow_up,50.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025934.jpg,3176,5,no
+HAM_0006827,ISIC_0031702,bkl,histo,70.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031702.jpg,530,2,no
+HAM_0000371,ISIC_0025395,nv,follow_up,55.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025395.jpg,5024,5,no
+HAM_0006891,ISIC_0031367,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031367.jpg,3844,5,no
+HAM_0000370,ISIC_0025998,nv,follow_up,70.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025998.jpg,4658,5,no
+HAM_0004558,ISIC_0030341,akiec,histo,70.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030341.jpg,9784,0,no
+HAM_0000562,ISIC_0026166,nv,histo,55.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026166.jpg,9144,5,no
+HAM_0001732,ISIC_0024502,nv,follow_up,45.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024502.jpg,6398,5,no
+HAM_0002734,ISIC_0028190,akiec,histo,45.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028190.jpg,9809,0,no
+HAM_0003660,ISIC_0026667,nv,follow_up,55.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026667.jpg,5004,5,no
+HAM_0007447,ISIC_0030489,nv,follow_up,30.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030489.jpg,5369,5,no
+HAM_0002306,ISIC_0027606,bkl,histo,65.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027606.jpg,405,2,no
+HAM_0002953,ISIC_0025126,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025126.jpg,4135,5,no
+HAM_0001140,ISIC_0024884,nv,follow_up,55.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024884.jpg,3429,5,no
+HAM_0002148,ISIC_0031214,nv,follow_up,70.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031214.jpg,5198,5,no
+HAM_0000573,ISIC_0024988,nv,follow_up,40.0,female,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024988.jpg,6575,5,no
+HAM_0000993,ISIC_0032696,bcc,histo,70.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032696.jpg,2497,1,no
+HAM_0002069,ISIC_0029331,bcc,histo,50.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029331.jpg,2689,1,no
+HAM_0006157,ISIC_0033855,bkl,consensus,80.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033855.jpg,961,2,no
+HAM_0000868,ISIC_0032316,bcc,histo,65.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032316.jpg,2960,1,no
+HAM_0001717,ISIC_0028700,nv,follow_up,70.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028700.jpg,6410,5,no
+HAM_0000139,ISIC_0027909,nv,histo,45.0,female,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027909.jpg,8133,5,no
+HAM_0003510,ISIC_0031507,nv,follow_up,65.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031507.jpg,6433,5,no
+HAM_0002111,ISIC_0031534,nv,follow_up,45.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031534.jpg,3467,5,no
+HAM_0006511,ISIC_0029892,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029892.jpg,3258,5,no
+HAM_0006506,ISIC_0028408,nv,histo,55.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028408.jpg,8551,5,no
+HAM_0000473,ISIC_0027356,nv,follow_up,35.0,male,neck,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027356.jpg,3491,5,no
+HAM_0001622,ISIC_0032360,nv,follow_up,55.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032360.jpg,6256,5,no
+HAM_0002466,ISIC_0030128,nv,follow_up,30.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030128.jpg,3239,5,no
+HAM_0005037,ISIC_0028108,nv,follow_up,45.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028108.jpg,3475,5,no
+HAM_0002863,ISIC_0024769,nv,follow_up,50.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024769.jpg,4912,5,no
+HAM_0004393,ISIC_0029774,nv,follow_up,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029774.jpg,6644,5,no
+HAM_0001341,ISIC_0025191,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025191.jpg,6450,5,no
+HAM_0001959,ISIC_0027600,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027600.jpg,3704,5,no
+HAM_0005468,ISIC_0029785,nv,follow_up,70.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029785.jpg,6508,5,no
+HAM_0005725,ISIC_0027634,nv,follow_up,60.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027634.jpg,3125,5,no
+HAM_0005261,ISIC_0027390,nv,histo,35.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027390.jpg,8422,5,no
+HAM_0003287,ISIC_0026846,bkl,consensus,80.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026846.jpg,1018,2,no
+HAM_0003648,ISIC_0031730,nv,follow_up,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031730.jpg,3300,5,no
+HAM_0000763,ISIC_0028217,nv,histo,35.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028217.jpg,8565,5,no
+HAM_0006696,ISIC_0026094,mel,histo,20.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026094.jpg,2055,4,no
+HAM_0005102,ISIC_0028128,nv,histo,55.0,male,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028128.jpg,8988,5,no
+HAM_0006527,ISIC_0029094,mel,histo,45.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029094.jpg,2251,4,no
+HAM_0005951,ISIC_0027325,nv,follow_up,50.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027325.jpg,4327,5,no
+HAM_0001470,ISIC_0030361,nv,histo,40.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030361.jpg,8125,5,no
+HAM_0006189,ISIC_0033269,mel,histo,55.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033269.jpg,1703,4,no
+HAM_0005810,ISIC_0030469,nv,follow_up,45.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030469.jpg,3301,5,no
+HAM_0001903,ISIC_0026984,akiec,histo,50.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026984.jpg,9964,0,no
+HAM_0007293,ISIC_0026735,mel,histo,85.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026735.jpg,2249,4,no
+HAM_0003132,ISIC_0029259,nv,follow_up,35.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029259.jpg,6385,5,no
+HAM_0007223,ISIC_0024783,nv,follow_up,35.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024783.jpg,5071,5,no
+HAM_0000202,ISIC_0027219,bkl,histo,50.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027219.jpg,472,2,no
+HAM_0006116,ISIC_0028117,nv,histo,15.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028117.jpg,8433,5,no
+HAM_0000651,ISIC_0032178,nv,follow_up,65.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032178.jpg,5044,5,no
+HAM_0007352,ISIC_0029739,nv,follow_up,40.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029739.jpg,6476,5,no
+HAM_0001505,ISIC_0024511,akiec,histo,55.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024511.jpg,9982,0,no
+HAM_0002113,ISIC_0029839,mel,histo,65.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029839.jpg,2099,4,no
+HAM_0003859,ISIC_0027167,bkl,consensus,75.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027167.jpg,1033,2,no
+HAM_0007506,ISIC_0029403,nv,follow_up,60.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029403.jpg,6264,5,no
+HAM_0007231,ISIC_0029114,nv,follow_up,60.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029114.jpg,5107,5,no
+HAM_0001768,ISIC_0026019,nv,follow_up,30.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026019.jpg,5739,5,no
+HAM_0006490,ISIC_0024979,nv,follow_up,45.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024979.jpg,3081,5,no
+HAM_0005787,ISIC_0027114,nv,histo,40.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027114.jpg,8571,5,no
+HAM_0005446,ISIC_0031868,nv,follow_up,55.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031868.jpg,6178,5,no
+HAM_0003342,ISIC_0027726,nv,follow_up,60.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027726.jpg,5718,5,no
+HAM_0000692,ISIC_0025364,nv,follow_up,50.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025364.jpg,3171,5,no
+HAM_0002704,ISIC_0031638,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031638.jpg,3307,5,no
+HAM_0003551,ISIC_0031800,nv,follow_up,5.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031800.jpg,3731,5,no
+HAM_0004576,ISIC_0028738,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028738.jpg,6229,5,no
+HAM_0002620,ISIC_0032490,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032490.jpg,3169,5,no
+HAM_0006031,ISIC_0025374,bkl,histo,75.0,female,scalp,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025374.jpg,616,2,no
+HAM_0002247,ISIC_0029205,nv,follow_up,50.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029205.jpg,4853,5,no
+HAM_0006360,ISIC_0027926,nv,follow_up,55.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027926.jpg,6250,5,no
+HAM_0004842,ISIC_0026854,nv,follow_up,60.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026854.jpg,3878,5,no
+HAM_0007593,ISIC_0031854,nv,follow_up,60.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031854.jpg,4382,5,no
+HAM_0006682,ISIC_0027778,nv,follow_up,30.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027778.jpg,6380,5,no
+HAM_0004478,ISIC_0026793,nv,follow_up,40.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026793.jpg,5704,5,no
+HAM_0003794,ISIC_0029429,nv,follow_up,50.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029429.jpg,5975,5,no
+HAM_0003664,ISIC_0030533,bkl,histo,75.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030533.jpg,618,2,no
+HAM_0005224,ISIC_0026929,nv,follow_up,50.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026929.jpg,3906,5,no
+HAM_0004735,ISIC_0030000,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030000.jpg,3559,5,no
+HAM_0001735,ISIC_0028587,bkl,consensus,80.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028587.jpg,1012,2,no
+HAM_0005183,ISIC_0029696,nv,histo,65.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029696.jpg,8710,5,no
+HAM_0005313,ISIC_0033335,nv,consensus,20.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033335.jpg,9442,5,no
+HAM_0002137,ISIC_0030217,nv,follow_up,45.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030217.jpg,5459,5,no
+HAM_0006343,ISIC_0024997,bkl,histo,60.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024997.jpg,582,2,no
+HAM_0002937,ISIC_0029478,nv,follow_up,40.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029478.jpg,4887,5,no
+HAM_0000360,ISIC_0025854,nv,follow_up,35.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025854.jpg,4208,5,no
+HAM_0006081,ISIC_0030691,nv,follow_up,45.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030691.jpg,5791,5,no
+HAM_0006000,ISIC_0032121,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032121.jpg,4635,5,no
+HAM_0002003,ISIC_0031934,nv,histo,20.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031934.jpg,8500,5,no
+HAM_0000225,ISIC_0029645,nv,histo,40.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029645.jpg,8629,5,no
+HAM_0002289,ISIC_0032266,nv,follow_up,55.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032266.jpg,3750,5,no
+HAM_0002445,ISIC_0030879,nv,follow_up,75.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030879.jpg,5373,5,no
+HAM_0002085,ISIC_0031336,nv,follow_up,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031336.jpg,5009,5,no
+HAM_0001327,ISIC_0032489,nv,histo,45.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032489.jpg,8572,5,no
+HAM_0003567,ISIC_0028895,nv,follow_up,55.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028895.jpg,4873,5,no
+HAM_0005732,ISIC_0025741,nv,follow_up,35.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025741.jpg,6328,5,no
+HAM_0007563,ISIC_0025075,bkl,histo,60.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025075.jpg,443,2,no
+HAM_0005080,ISIC_0027951,nv,follow_up,65.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027951.jpg,4054,5,no
+HAM_0006922,ISIC_0024807,nv,follow_up,65.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024807.jpg,4067,5,no
+HAM_0000989,ISIC_0028070,nv,follow_up,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028070.jpg,5006,5,no
+HAM_0000437,ISIC_0027731,nv,follow_up,55.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027731.jpg,4105,5,no
+HAM_0004114,ISIC_0026844,bkl,histo,75.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026844.jpg,300,2,no
+HAM_0001372,ISIC_0031103,vasc,consensus,35.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031103.jpg,2440,6,no
+HAM_0001269,ISIC_0027582,nv,histo,40.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027582.jpg,8084,5,no
+HAM_0002679,ISIC_0029590,nv,follow_up,45.0,female,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029590.jpg,5134,5,no
+HAM_0004664,ISIC_0027566,nv,follow_up,5.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027566.jpg,3732,5,no
+HAM_0006165,ISIC_0029964,nv,follow_up,55.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029964.jpg,5485,5,no
+HAM_0003573,ISIC_0026447,nv,follow_up,40.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026447.jpg,5968,5,no
+HAM_0000382,ISIC_0031897,bkl,consensus,55.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031897.jpg,987,2,no
+HAM_0004023,ISIC_0029766,nv,follow_up,40.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029766.jpg,5254,5,no
+HAM_0001789,ISIC_0026882,nv,follow_up,40.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026882.jpg,6235,5,no
+HAM_0005528,ISIC_0028391,nv,follow_up,55.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028391.jpg,4833,5,no
+HAM_0005544,ISIC_0027791,nv,follow_up,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027791.jpg,6645,5,no
+HAM_0003849,ISIC_0027185,nv,follow_up,50.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027185.jpg,4745,5,no
+HAM_0002036,ISIC_0025739,nv,follow_up,35.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025739.jpg,5672,5,no
+HAM_0001186,ISIC_0033391,bkl,consensus,50.0,unknown,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033391.jpg,968,2,no
+HAM_0004755,ISIC_0029151,nv,follow_up,55.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029151.jpg,5486,5,no
+HAM_0004210,ISIC_0034081,nv,consensus,40.0,female,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0034081.jpg,9581,5,no
+HAM_0005164,ISIC_0028837,nv,follow_up,60.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028837.jpg,5860,5,no
+HAM_0007305,ISIC_0029933,mel,histo,45.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029933.jpg,1933,4,no
+HAM_0002177,ISIC_0025612,vasc,consensus,45.0,female,neck,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025612.jpg,2424,6,no
+HAM_0004097,ISIC_0025677,vasc,consensus,50.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025677.jpg,2414,6,no
+HAM_0000469,ISIC_0025408,nv,follow_up,50.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025408.jpg,4692,5,no
+HAM_0003668,ISIC_0024383,bkl,consensus,70.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024383.jpg,1001,2,no
+HAM_0001189,ISIC_0029777,nv,follow_up,30.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029777.jpg,6279,5,no
+HAM_0003404,ISIC_0029797,nv,follow_up,35.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029797.jpg,6086,5,no
+HAM_0001698,ISIC_0025797,nv,follow_up,40.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025797.jpg,5708,5,no
+HAM_0002080,ISIC_0029619,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029619.jpg,3419,5,no
+HAM_0005113,ISIC_0028516,nv,follow_up,70.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028516.jpg,4735,5,no
+HAM_0003064,ISIC_0029966,nv,follow_up,40.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029966.jpg,3182,5,no
+HAM_0006292,ISIC_0029058,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029058.jpg,4921,5,no
+HAM_0001699,ISIC_0029661,nv,histo,80.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029661.jpg,8381,5,no
+HAM_0000430,ISIC_0032477,nv,follow_up,35.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032477.jpg,6391,5,no
+HAM_0003970,ISIC_0025093,nv,follow_up,40.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025093.jpg,3853,5,no
+HAM_0000435,ISIC_0026620,nv,follow_up,40.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026620.jpg,3629,5,no
+HAM_0004291,ISIC_0031932,nv,histo,25.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031932.jpg,8516,5,no
+HAM_0006741,ISIC_0025886,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025886.jpg,5178,5,no
+HAM_0001135,ISIC_0033152,mel,histo,65.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033152.jpg,1498,4,no
+HAM_0004044,ISIC_0028606,nv,follow_up,30.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028606.jpg,5289,5,no
+HAM_0005228,ISIC_0026702,akiec,histo,80.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026702.jpg,9962,0,no
+HAM_0004847,ISIC_0030906,nv,follow_up,45.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030906.jpg,3423,5,no
+HAM_0006676,ISIC_0026221,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026221.jpg,4736,5,no
+HAM_0001958,ISIC_0029580,bkl,histo,60.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029580.jpg,517,2,no
+HAM_0000891,ISIC_0027963,nv,histo,30.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027963.jpg,8595,5,no
+HAM_0000595,ISIC_0025991,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025991.jpg,5064,5,no
+HAM_0003250,ISIC_0031997,nv,follow_up,50.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031997.jpg,3167,5,no
+HAM_0003502,ISIC_0027290,nv,follow_up,60.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027290.jpg,3431,5,no
+HAM_0007034,ISIC_0029529,nv,follow_up,40.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029529.jpg,6035,5,no
+HAM_0004440,ISIC_0027631,bcc,histo,65.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027631.jpg,2695,1,no
+HAM_0001856,ISIC_0027666,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027666.jpg,5490,5,no
+HAM_0001267,ISIC_0030454,nv,follow_up,45.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030454.jpg,5260,5,no
+HAM_0003889,ISIC_0026005,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026005.jpg,5953,5,no
+HAM_0004624,ISIC_0028329,bcc,histo,80.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028329.jpg,2818,1,no
+HAM_0001496,ISIC_0028000,nv,follow_up,65.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028000.jpg,4983,5,no
+HAM_0001447,ISIC_0027247,nv,follow_up,45.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027247.jpg,4461,5,no
+HAM_0004631,ISIC_0032473,nv,follow_up,55.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032473.jpg,5000,5,no
+HAM_0000274,ISIC_0031479,mel,histo,75.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031479.jpg,1777,4,no
+HAM_0002913,ISIC_0025070,nv,follow_up,25.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025070.jpg,6092,5,no
+HAM_0002836,ISIC_0030289,nv,follow_up,35.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030289.jpg,3489,5,no
+HAM_0004758,ISIC_0028491,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028491.jpg,4956,5,no
+HAM_0001530,ISIC_0030013,nv,follow_up,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030013.jpg,3073,5,no
+HAM_0002144,ISIC_0031682,nv,follow_up,35.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031682.jpg,3752,5,no
+HAM_0002891,ISIC_0028906,nv,follow_up,65.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028906.jpg,3952,5,no
+HAM_0000134,ISIC_0029064,nv,follow_up,60.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029064.jpg,6015,5,no
+HAM_0006728,ISIC_0031365,nv,follow_up,50.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031365.jpg,6549,5,no
+HAM_0004177,ISIC_0031907,nv,follow_up,45.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031907.jpg,3287,5,no
+HAM_0005889,ISIC_0029930,akiec,histo,70.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029930.jpg,9748,0,no
+HAM_0005452,ISIC_0024722,nv,follow_up,65.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024722.jpg,5397,5,no
+HAM_0006694,ISIC_0029657,nv,follow_up,45.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029657.jpg,6676,5,no
+HAM_0007585,ISIC_0032347,nv,histo,35.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032347.jpg,8203,5,no
+HAM_0001980,ISIC_0032012,nv,follow_up,55.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032012.jpg,5543,5,no
+HAM_0006595,ISIC_0028223,bkl,histo,55.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028223.jpg,564,2,no
+HAM_0004090,ISIC_0031271,df,consensus,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031271.jpg,1190,3,no
+HAM_0007115,ISIC_0029584,nv,follow_up,25.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029584.jpg,5900,5,no
+HAM_0004955,ISIC_0027128,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027128.jpg,5820,5,no
+HAM_0003398,ISIC_0031888,bkl,confocal,85.0,female,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031888.jpg,784,2,no
+HAM_0001866,ISIC_0026873,nv,follow_up,55.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026873.jpg,6317,5,no
+HAM_0004216,ISIC_0034312,nv,consensus,40.0,female,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0034312.jpg,9590,5,no
+HAM_0003939,ISIC_0027172,akiec,histo,75.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027172.jpg,9829,0,no
+HAM_0006084,ISIC_0027641,nv,follow_up,65.0,female,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027641.jpg,4862,5,no
+HAM_0005081,ISIC_0029326,nv,follow_up,30.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029326.jpg,5978,5,no
+HAM_0002087,ISIC_0027949,nv,histo,60.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027949.jpg,8733,5,no
+HAM_0004759,ISIC_0030467,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030467.jpg,4953,5,no
+HAM_0006341,ISIC_0024681,nv,follow_up,35.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024681.jpg,5870,5,no
+HAM_0004471,ISIC_0027353,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027353.jpg,4278,5,no
+HAM_0005428,ISIC_0031654,nv,histo,15.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031654.jpg,8144,5,no
+HAM_0003705,ISIC_0025263,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025263.jpg,6427,5,no
+HAM_0006233,ISIC_0033290,nv,consensus,60.0,male,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033290.jpg,9547,5,no
+HAM_0001599,ISIC_0026066,nv,follow_up,50.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026066.jpg,4911,5,no
+HAM_0006518,ISIC_0027618,nv,follow_up,35.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027618.jpg,5167,5,no
+HAM_0004551,ISIC_0031763,nv,follow_up,50.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031763.jpg,4456,5,no
+HAM_0000765,ISIC_0033445,nv,consensus,70.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033445.jpg,9398,5,no
+HAM_0000458,ISIC_0025714,nv,follow_up,20.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025714.jpg,4232,5,no
+HAM_0003119,ISIC_0030737,bcc,histo,45.0,male,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030737.jpg,2718,1,no
+HAM_0003772,ISIC_0024379,nv,follow_up,35.0,female,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024379.jpg,3799,5,no
+HAM_0001630,ISIC_0028297,nv,histo,70.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028297.jpg,8610,5,no
+HAM_0000015,ISIC_0031453,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031453.jpg,3244,5,no
+HAM_0003058,ISIC_0028032,nv,histo,70.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028032.jpg,8758,5,no
+HAM_0002792,ISIC_0033169,bkl,consensus,80.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033169.jpg,960,2,no
+HAM_0001758,ISIC_0024362,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024362.jpg,4255,5,no
+HAM_0007128,ISIC_0025104,nv,follow_up,50.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025104.jpg,3671,5,no
+HAM_0002540,ISIC_0030471,nv,follow_up,35.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030471.jpg,5228,5,no
+HAM_0000303,ISIC_0026476,nv,follow_up,50.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026476.jpg,3254,5,no
+HAM_0001583,ISIC_0025280,nv,follow_up,35.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025280.jpg,5226,5,no
+HAM_0007006,ISIC_0025497,nv,follow_up,50.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025497.jpg,5944,5,no
+HAM_0005455,ISIC_0029416,nv,follow_up,40.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029416.jpg,6271,5,no
+HAM_0001753,ISIC_0024929,mel,histo,55.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024929.jpg,1928,4,no
+HAM_0005976,ISIC_0030638,nv,follow_up,65.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030638.jpg,5468,5,no
+HAM_0004774,ISIC_0031497,nv,follow_up,30.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031497.jpg,6443,5,no
+HAM_0003540,ISIC_0029808,nv,consensus,75.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029808.jpg,9417,5,no
+HAM_0005614,ISIC_0030397,nv,histo,35.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030397.jpg,8414,5,no
+HAM_0006367,ISIC_0024926,nv,histo,35.0,female,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024926.jpg,8726,5,no
+HAM_0003588,ISIC_0025232,nv,follow_up,40.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025232.jpg,5562,5,no
+HAM_0004438,ISIC_0029712,nv,follow_up,45.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029712.jpg,5790,5,no
+HAM_0007576,ISIC_0027115,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027115.jpg,5758,5,no
+HAM_0004868,ISIC_0031538,nv,follow_up,60.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031538.jpg,5111,5,no
+HAM_0003209,ISIC_0031156,nv,follow_up,45.0,female,neck,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031156.jpg,3936,5,no
+HAM_0004379,ISIC_0031352,bkl,histo,55.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031352.jpg,607,2,no
+HAM_0005606,ISIC_0025928,bkl,histo,85.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025928.jpg,445,2,no
+HAM_0002912,ISIC_0028958,bkl,consensus,60.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028958.jpg,1062,2,no
+HAM_0000740,ISIC_0032142,nv,follow_up,50.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032142.jpg,6356,5,no
+HAM_0000793,ISIC_0030286,nv,follow_up,60.0,female,genital,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030286.jpg,4705,5,no
+HAM_0000398,ISIC_0027064,bkl,histo,60.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027064.jpg,654,2,no
+HAM_0005556,ISIC_0028383,nv,follow_up,50.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028383.jpg,4253,5,no
+HAM_0002481,ISIC_0024684,nv,histo,20.0,male,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024684.jpg,8900,5,no
+HAM_0006357,ISIC_0024835,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024835.jpg,3847,5,no
+HAM_0002202,ISIC_0027315,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027315.jpg,3015,5,no
+HAM_0006944,ISIC_0030762,nv,follow_up,50.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030762.jpg,5713,5,no
+HAM_0006178,ISIC_0031100,nv,follow_up,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031100.jpg,3077,5,no
+HAM_0002100,ISIC_0031440,nv,histo,55.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031440.jpg,7067,5,no
+HAM_0000390,ISIC_0026756,nv,follow_up,30.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026756.jpg,6368,5,no
+HAM_0005700,ISIC_0031904,nv,histo,45.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031904.jpg,7204,5,no
+HAM_0001853,ISIC_0032306,bkl,histo,55.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032306.jpg,104,2,no
+HAM_0003040,ISIC_0028170,nv,consensus,55.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028170.jpg,9420,5,no
+HAM_0005036,ISIC_0025815,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025815.jpg,3660,5,no
+HAM_0002515,ISIC_0028744,nv,histo,50.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028744.jpg,8645,5,no
+HAM_0001167,ISIC_0028448,bkl,consensus,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028448.jpg,1022,2,no
+HAM_0005757,ISIC_0026496,bcc,histo,70.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026496.jpg,2738,1,no
+HAM_0003467,ISIC_0031089,nv,follow_up,30.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031089.jpg,4361,5,no
+HAM_0001332,ISIC_0026953,nv,follow_up,55.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026953.jpg,4106,5,no
+HAM_0001338,ISIC_0028428,nv,follow_up,55.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028428.jpg,3580,5,no
+HAM_0003644,ISIC_0030202,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030202.jpg,3744,5,no
+HAM_0002527,ISIC_0026717,bkl,consensus,70.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026717.jpg,893,2,no
+HAM_0004660,ISIC_0027504,bkl,histo,80.0,male,scalp,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027504.jpg,706,2,no
+HAM_0002782,ISIC_0030536,nv,follow_up,55.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030536.jpg,3399,5,no
+HAM_0003167,ISIC_0024864,mel,histo,40.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0024864.jpg,2276,4,no
+HAM_0001182,ISIC_0029361,nv,follow_up,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029361.jpg,5322,5,no
+HAM_0002720,ISIC_0025277,mel,histo,75.0,male,ear,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025277.jpg,1264,4,no
+HAM_0001436,ISIC_0029128,nv,follow_up,75.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029128.jpg,4122,5,no
+HAM_0003982,ISIC_0030056,bkl,consensus,50.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030056.jpg,1053,2,no
+HAM_0002644,ISIC_0029417,akiec,histo,80.0,female,neck,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029417.jpg,9687,0,no
+HAM_0000882,ISIC_0032241,nv,follow_up,50.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032241.jpg,3842,5,no
+HAM_0005897,ISIC_0027511,nv,follow_up,50.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027511.jpg,5301,5,no
+HAM_0000213,ISIC_0029167,nv,follow_up,60.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029167.jpg,4006,5,no
+HAM_0006578,ISIC_0030671,nv,follow_up,45.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030671.jpg,5139,5,no
+HAM_0004092,ISIC_0028300,nv,follow_up,55.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028300.jpg,6313,5,no
+HAM_0004793,ISIC_0028102,nv,follow_up,60.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028102.jpg,3707,5,no
+HAM_0005267,ISIC_0026423,nv,histo,45.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026423.jpg,7114,5,no
+HAM_0001636,ISIC_0030866,nv,follow_up,50.0,female,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030866.jpg,4112,5,no
+HAM_0006611,ISIC_0028985,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028985.jpg,3655,5,no
+HAM_0001618,ISIC_0030659,bcc,histo,60.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030659.jpg,2562,1,no
+HAM_0004739,ISIC_0025234,mel,histo,70.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025234.jpg,1267,4,no
+HAM_0007127,ISIC_0032362,nv,histo,35.0,female,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032362.jpg,7187,5,no
+HAM_0001762,ISIC_0030535,nv,histo,60.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030535.jpg,8693,5,no
+HAM_0005877,ISIC_0029204,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029204.jpg,6651,5,no
+HAM_0006943,ISIC_0027336,nv,follow_up,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027336.jpg,5957,5,no
+HAM_0004608,ISIC_0028979,nv,follow_up,40.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028979.jpg,4094,5,no
+HAM_0002401,ISIC_0028204,nv,follow_up,40.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028204.jpg,4889,5,no
+HAM_0007438,ISIC_0028203,nv,follow_up,60.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028203.jpg,5092,5,no
+HAM_0001492,ISIC_0025305,nv,histo,30.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025305.jpg,8580,5,no
+HAM_0007417,ISIC_0026801,nv,follow_up,60.0,male,genital,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026801.jpg,5859,5,no
+HAM_0006276,ISIC_0029285,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029285.jpg,5666,5,no
+HAM_0001871,ISIC_0030834,nv,follow_up,50.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030834.jpg,5211,5,no
+HAM_0005808,ISIC_0030496,nv,follow_up,65.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030496.jpg,6281,5,no
+HAM_0004062,ISIC_0028742,nv,follow_up,50.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028742.jpg,4920,5,no
+HAM_0000281,ISIC_0030577,nv,follow_up,60.0,female,genital,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030577.jpg,5108,5,no
+HAM_0003975,ISIC_0030098,nv,follow_up,40.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030098.jpg,5620,5,no
+HAM_0000615,ISIC_0026758,nv,follow_up,45.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026758.jpg,6161,5,no
+HAM_0001882,ISIC_0025866,nv,follow_up,55.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025866.jpg,3874,5,no
+HAM_0004252,ISIC_0030461,nv,follow_up,55.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030461.jpg,3820,5,no
+HAM_0002794,ISIC_0031596,nv,histo,55.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031596.jpg,8686,5,no
+HAM_0001960,ISIC_0032166,nv,follow_up,40.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032166.jpg,3749,5,no
+HAM_0002748,ISIC_0028289,nv,follow_up,45.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028289.jpg,3106,5,no
+HAM_0005394,ISIC_0026903,nv,follow_up,60.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026903.jpg,5764,5,no
+HAM_0003368,ISIC_0034270,nv,consensus,45.0,female,unknown,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0034270.jpg,9414,5,no
+HAM_0005161,ISIC_0030472,nv,follow_up,65.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030472.jpg,5471,5,no
+HAM_0003053,ISIC_0028824,nv,follow_up,50.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028824.jpg,4961,5,no
+HAM_0004826,ISIC_0027564,nv,follow_up,45.0,male,genital,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027564.jpg,3469,5,no
+HAM_0000859,ISIC_0029715,akiec,histo,70.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029715.jpg,9781,0,no
+HAM_0005959,ISIC_0025058,nv,follow_up,25.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025058.jpg,4754,5,no
+HAM_0000598,ISIC_0026557,nv,follow_up,50.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026557.jpg,3165,5,no
+HAM_0004257,ISIC_0025452,vasc,consensus,55.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025452.jpg,2459,6,no
+HAM_0000958,ISIC_0028175,nv,follow_up,45.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028175.jpg,3460,5,no
+HAM_0002475,ISIC_0026685,nv,follow_up,70.0,female,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026685.jpg,4884,5,no
+HAM_0003694,ISIC_0028818,bcc,histo,70.0,male,foot,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028818.jpg,2686,1,no
+HAM_0000124,ISIC_0025091,nv,follow_up,40.0,male,upper extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025091.jpg,5737,5,no
+HAM_0007222,ISIC_0030996,nv,follow_up,45.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030996.jpg,6399,5,no
+HAM_0007594,ISIC_0028772,nv,follow_up,55.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028772.jpg,4298,5,no
+HAM_0002361,ISIC_0026285,nv,follow_up,65.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026285.jpg,6495,5,no
+HAM_0006007,ISIC_0031737,nv,follow_up,45.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031737.jpg,5748,5,no
+HAM_0001161,ISIC_0028691,nv,follow_up,50.0,female,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028691.jpg,4936,5,no
+HAM_0000499,ISIC_0029599,nv,follow_up,45.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029599.jpg,3899,5,no
+HAM_0002674,ISIC_0029646,nv,follow_up,20.0,female,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0029646.jpg,5750,5,no
+HAM_0001687,ISIC_0027230,nv,follow_up,50.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027230.jpg,4174,5,no
+HAM_0005391,ISIC_0030633,nv,follow_up,45.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030633.jpg,5827,5,no
+HAM_0003547,ISIC_0027921,nv,follow_up,50.0,male,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027921.jpg,6628,5,no
+HAM_0005868,ISIC_0025845,nv,follow_up,65.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0025845.jpg,5049,5,no
+HAM_0005699,ISIC_0028547,nv,follow_up,60.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028547.jpg,6265,5,no
+HAM_0007472,ISIC_0027274,nv,follow_up,60.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027274.jpg,4768,5,no
+HAM_0004449,ISIC_0032332,nv,follow_up,35.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032332.jpg,5806,5,no
+HAM_0002014,ISIC_0031120,nv,follow_up,55.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031120.jpg,4358,5,no
+HAM_0002849,ISIC_0032229,nv,follow_up,80.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032229.jpg,5699,5,no
+HAM_0006731,ISIC_0026683,nv,follow_up,30.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026683.jpg,4360,5,no
+HAM_0000107,ISIC_0033299,mel,histo,85.0,male,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0033299.jpg,1638,4,no
+HAM_0007540,ISIC_0032118,nv,follow_up,45.0,male,abdomen,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032118.jpg,6446,5,no
+HAM_0001639,ISIC_0026160,nv,follow_up,55.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0026160.jpg,5182,5,no
+HAM_0006136,ISIC_0028910,nv,follow_up,40.0,female,trunk,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0028910.jpg,6601,5,no
+HAM_0004823,ISIC_0032108,nv,follow_up,50.0,female,lower extremity,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032108.jpg,3912,5,no
+HAM_0001155,ISIC_0032987,mel,histo,70.0,male,face,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0032987.jpg,1919,4,no
+HAM_0001896,ISIC_0030203,bkl,histo,50.0,male,back,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0030203.jpg,402,2,no
+HAM_0001277,ISIC_0031927,akiec,histo,75.0,male,chest,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0031927.jpg,9939,0,no
+HAM_0002026,ISIC_0027524,nv,follow_up,40.0,female,neck,/kaggle/input/datasets/valentinagaleote/dullrazor-ham10000-preprocessed/dullrazor-HAM10000-preprocessed/ISIC_0027524.jpg,5293,5,no
